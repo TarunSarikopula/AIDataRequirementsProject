@@ -70,15 +70,15 @@ A structured, balanced, and validated dataset system that allows developers to m
 
 ---
 
-## 6. Assumptions & Validation Plan
+## ## 6. Assumptions & Validation Plan
 
 | Assumption ID | Assumption | Validation Plan |
 |----------------|-------------|-----------------|
-| A1 | Developers have access to public web data sources that are legally usable. | Confirm data collection policy with client and check scraping terms. |
-| A2 | The client’s AI models require categorized question-answer data. | Review current AI training pipeline to confirm data format needs. |
-| A3 | The client can provide sample datasets for testing bias detection. | Request sample datasets during the requirements validation phase. |
-| A4 | Bias detection can be done through category frequency analysis. | Validate with the client’s data science team during prototype review. |
-| A5 | Data volume will not exceed 500,000 records per dataset. | Confirm dataset scale in initial sprint planning meeting. |
+| A1 | Developers will have access to publicly available and legally usable web data sources. | Verify compliance with data collection policies and confirm permitted scraping sources with the client. |
+| A2 | The client’s AI training models require separate and categorized question-answer data. | Review the client’s existing AI pipeline and confirm data structure and storage format requirements. |
+| A3 | The client can provide representative sample datasets for testing bias detection functionality. | Obtain at least one sample dataset during the requirements validation phase for initial analysis. |
+| A4 | Bias detection can be achieved through category frequency and statistical distribution analysis. | Validate bias detection logic and approach with the client’s data science team during prototype review. |
+| A5 | The expected dataset size will not exceed approximately 500,000 records per dataset. | Confirm data scale and storage limitations with the client during sprint planning and system design review. |
 
 ---
 
